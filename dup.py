@@ -1,4 +1,9 @@
 nums = [1,2,3,4,5,1,2,3]
-for i in set(nums):
-    if nums.count(i)>1:
-        print
+seen = set()
+dupes = set()
+for num in nums:
+    if num in seen:
+        dupes.add(num)
+    else:
+        seen.add(num)
+print (list(dupes))
